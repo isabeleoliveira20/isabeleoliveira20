@@ -4,8 +4,6 @@
   <img src="https://media.tenor.com/LIzPR1aN3xMAAAAi/neoboxd-hello-kitty.gif" width="250px"/>
 </p>
 
-Desenvolvedora de sistemas apaixonada por tecnologia e ideias impactadoras  
-
 Diretora Administrativa Financeiro pela Signal Jr - Soluções em TI
 
 Estudante de Sistemas de Informação pela UFRRJ  
